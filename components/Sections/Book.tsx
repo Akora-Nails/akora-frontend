@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
-import { estimate, formatRs, nailArt, services } from "@/lib/akora-data";
+import { estimate, formatRs, nailArt, services } from "@/lib/glossea-data";
 import { cn } from "@/lib/utils";
 import { SectionHead } from "./SectionHead";
 
@@ -15,8 +15,8 @@ export function Book() {
   const copy = async () => {
     const s = services.find((x) => x.id === svc);
     const arts = Object.entries(art).filter(([, n]) => n > 0).map(([id, n]) => `${nailArt.find((a) => a.id === id)!.name} ×${n}`);
-    const msg = `Hi Akora! I'd love to book: ${s?.name ?? "a service"}${arts.length ? ` + ${arts.join(", ")}` : ""}. Estimate ${formatRs(est.total)}${est.upwards ? "+" : ""}.`;
-    try { await navigator.clipboard.writeText(msg); toast.success("Booking request copied — send it to Akora to confirm."); }
+    const msg = `Hi Glosséa! I'd love to book: ${s?.name ?? "a service"}${arts.length ? ` + ${arts.join(", ")}` : ""}. Estimate ${formatRs(est.total)}${est.upwards ? "+" : ""}.`;
+    try { await navigator.clipboard.writeText(msg); toast.success("Booking request copied — send it to Glosséa to confirm."); }
     catch { toast(msg); }
   };
   return (

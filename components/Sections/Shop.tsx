@@ -19,8 +19,8 @@ export function Shop() {
   const [bag, setBag] = useState<string[]>([]);
   const toggle = (id: string) => setBag((b) => (b.includes(id) ? b.filter((x) => x !== id) : [...b, id]));
   const send = async () => {
-    const msg = `Hi Akora! I'd like to ask about: ${bag.map((id) => shopItems.find((s) => s.id === id)!.name).join(", ")}.`;
-    try { await navigator.clipboard.writeText(msg); toast.success("Enquiry copied — paste it into a message to Akora."); }
+    const msg = `Hi Glosséa! I'd like to ask about: ${bag.map((id) => shopItems.find((s) => s.id === id)!.name).join(", ")}.`;
+    try { await navigator.clipboard.writeText(msg); toast.success("Enquiry copied — paste it into a message to Glosséa."); }
     catch { toast(msg); }
   };
   return (

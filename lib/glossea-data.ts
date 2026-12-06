@@ -11,7 +11,7 @@ export const services: Service[] = [
   { id: "acrylic", group: "Acrylic Extensions", name: "Acrylic Extensions with Gel colour", price: 5000 },
   { id: "acrylic-refill", group: "Acrylic Extensions", name: "Acrylic refill with Gel colour", price: 4000 },
   { id: "soak", group: "Soak-off / Removal", name: "Soak off / removal", price: 600 },
-  { id: "soak-foreign", group: "Soak-off / Removal", name: "Foreign soak off / removal", detail: "Work not done by Akora", price: 1000 },
+  { id: "soak-foreign", group: "Soak-off / Removal", name: "Foreign soak off / removal", detail: "Work not done by Glosséa", price: 1000 },
 ];
 
 export type Art = { id: string; name: string; price: number; upwards: boolean };

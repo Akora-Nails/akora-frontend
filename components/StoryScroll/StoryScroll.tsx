@@ -9,7 +9,7 @@ import chrome from "@/assets/nails-chrome.jpg";
 import cateye from "@/assets/nails-cateye.jpg";
 import tips from "@/assets/nails-tips.jpg";
 import { Button } from "@/components/ui/button";
-import { formatRs, services } from "@/lib/akora-data";
+import { formatRs, services } from "@/lib/glossea-data";
 
 const mani = services.filter((s) => s.group === "Manicure");
 const enh = [
@@ -57,7 +57,7 @@ export function StoryScroll() {
         // Where the wordmark must travel (the hero is centred in the pinned stage, which sits at the viewport top).
         const flight = () => {
           if (!logo?.firstChild || !giant) return { x: 0, y: 0, scale: 1 };
-          const to = textRect(logo.firstChild); // the "Akora" text node, without the trailing dot
+          const to = textRect(logo.firstChild); // the "Glosséa" text node, without the trailing dot
           return {
             x: to.left + to.width / 2 - stage.clientWidth / 2,
             y: to.top + to.height / 2 - stage.clientHeight / 2,
@@ -71,7 +71,7 @@ export function StoryScroll() {
         gsap.set(q(".bg-blush, .bg-wine"), { autoAlpha: 0 });
         gsap.set("#nav-logo, #site-header-bg", { autoAlpha: 0 });
 
-        // Scene 1 -> 2 : bottle drifts right & tilts, "Akora" flies up into the navbar logo
+        // Scene 1 -> 2 : bottle drifts right & tilts, "Glosséa" flies up into the navbar logo
         // (on phones the bottle shrinks into the gap above the text card instead of sitting behind it)
         tl.to(q(".bottle"), { xPercent: T(mobile ? 30 : 55 * m), yPercent: T(mobile ? -46 : 0), rotate: T(-12), scale: mobile ? 0.6 : 0.92, duration: 1 }, 0)
           .to(q(".s1 .giant"), { x: () => T(flight().x), y: () => T(flight().y), scale: () => (reduce ? 1 : flight().scale), duration: 0.9, ease: "power3.inOut" }, 0)
@@ -129,7 +129,7 @@ export function StoryScroll() {
   }, []);
 
   return (
-    <section ref={root} aria-label="The Akora story" className="relative h-[700vh] sm:h-[800vh]">
+    <section ref={root} aria-label="The Glosséa story" className="relative h-[700vh] sm:h-[800vh]">
       <div className="sticky top-0 h-svh overflow-hidden">
         {/* background layers (hidden until GSAP takes over, so nothing flashes on first paint) */}
         <div className="absolute inset-0 bg-background" />
@@ -138,7 +138,7 @@ export function StoryScroll() {
 
         {/* Scene 1 */}
         <div className="scene s1 absolute inset-0 flex flex-col items-center justify-center">
-          <h1 className="giant text-giant select-none text-primary/90" aria-label="Akora Nails">Akora</h1>
+          <h1 className="giant text-giant select-none text-primary/90" aria-label="Glosséa Nails">Glosséa</h1>
           <div className="intro absolute bottom-[9vh] z-20 px-6 text-center">
             <p className="eyebrow text-muted-foreground">Nail Technician · Sri Lanka</p>
             <p className="mt-3 font-display text-xl italic sm:text-2xl">Hand-finished nails, one appointment at a time.</p>

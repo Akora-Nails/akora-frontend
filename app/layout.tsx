@@ -17,7 +17,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Akora Nails — Nail Technician, Sri Lanka",
+  title: "Glosséa Nails - Nail Technician, Sri Lanka",
   description:
     "Hand-finished nails, one appointment at a time. Manicures, Gel X, polygel, acrylic and nail art from a home-based studio in Sri Lanka.",
 };

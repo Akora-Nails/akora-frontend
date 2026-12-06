@@ -2,7 +2,7 @@
 
 import { useMemo } from "react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { formatRs, nailArt, services } from "@/lib/akora-data";
+import { formatRs, nailArt, services } from "@/lib/glossea-data";
 import { SectionHead } from "./SectionHead";
 
 export function Menu() {

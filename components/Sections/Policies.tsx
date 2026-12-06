@@ -1,7 +1,7 @@
 "use client";
 
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { policies } from "@/lib/akora-data";
+import { policies } from "@/lib/glossea-data";
 
 export function Policies() {
   return (
