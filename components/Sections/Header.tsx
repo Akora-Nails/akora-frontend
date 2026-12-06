@@ -10,7 +10,7 @@ const links = [["Menu", "#menu"], ["Gallery", "#gallery"], ["Shop", "#shop"], ["
 export function Header() {
   return (
     <header id="site-header" className="fixed inset-x-0 top-0 z-50">
-      <div id="site-header-bg" aria-hidden className="absolute inset-0 bg-background/90 shadow-sm backdrop-blur" />
+      <div id="site-header-bg" aria-hidden className="absolute inset-0 bg-background/95 shadow-sm" />
       <nav className="relative mx-auto flex max-w-7xl items-center justify-between px-6 py-4" aria-label="Main">
         <a id="nav-logo" href="#top" className="font-display text-2xl italic tracking-tight">Glosséa<span className="text-primary">.</span></a>
         <ul className="hidden items-center gap-8 text-sm md:flex">

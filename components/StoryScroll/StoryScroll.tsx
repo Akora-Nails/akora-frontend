@@ -41,7 +41,7 @@ export function StoryScroll() {
         const q = gsap.utils.selector(el);
         const tl = gsap.timeline({
           defaults: { ease: "power2.inOut" },
-          scrollTrigger: { trigger: el, start: "top top", end: "bottom bottom", scrub: reduce ? true : 0.8, invalidateOnRefresh: true },
+          scrollTrigger: { trigger: el, start: "top top", end: "bottom bottom", scrub: true, /* Lenis supplies the smoothing */ invalidateOnRefresh: true },
         });
         const T = (v: number) => (reduce ? 0 : v); // transforms disabled for reduced motion
 
@@ -148,9 +148,9 @@ export function StoryScroll() {
 
         {/* Scene 2 – manicures */}
         <div className="scene s2 invisible absolute inset-0 opacity-0">
-          <div className="marquee absolute top-[14vh] whitespace-nowrap text-giant text-primary/15">Care · Shape · Shine · Care</div>
+          <div className="marquee absolute will-change-transform top-[14vh] whitespace-nowrap text-giant text-primary/15">Care · Shape · Shine · Care</div>
           <div className="relative z-20 mx-auto flex h-full max-w-6xl items-end px-6 pb-[10vh] lg:items-center lg:pb-0">
-            <div className="max-w-md rounded-2xl sm:bg-background/85 sm:p-6 sm:backdrop-blur-sm lg:bg-transparent lg:p-0 lg:backdrop-blur-none">
+            <div className="max-w-md rounded-2xl sm:bg-background/95 sm:p-6 lg:bg-transparent lg:p-0">
               <p className="eyebrow text-primary">01 — Manicure</p>
               <h2 className="mt-3 text-4xl font-light leading-tight sm:text-5xl">Clean, cared-for hands, <em>always.</em></h2>
               <ul className="mt-6 space-y-3">
@@ -169,9 +169,9 @@ export function StoryScroll() {
         {/* Scene 3 – enhancements */}
         <div className="scene s3 invisible absolute inset-0 opacity-0">
           <Image src={chrome} alt="Pearl chrome short nails with tiny pearls" sizes="16vw"
-            className="float-a absolute left-[4%] top-[12%] hidden h-auto w-[16vw] max-w-56 rounded-xl object-cover shadow-2xl lg:block" />
+            className="float-a absolute will-change-transform left-[4%] top-[12%] hidden h-auto w-[16vw] max-w-56 rounded-xl object-cover shadow-2xl lg:block" />
           <Image src={tips} alt="French tips and blooming gel floral nails" sizes="13vw"
-            className="float-b absolute bottom-[8%] left-[22%] hidden h-auto w-[13vw] max-w-48 rounded-xl object-cover shadow-2xl lg:block" />
+            className="float-b absolute will-change-transform bottom-[8%] left-[22%] hidden h-auto w-[13vw] max-w-48 rounded-xl object-cover shadow-2xl lg:block" />
           <div className="relative z-20 mx-auto flex h-full max-w-6xl flex-col justify-end pb-[8vh] px-6 sm:justify-center sm:pb-0 sm:items-end">
             <h2 className="giant -mx-[0.1em] -mb-[0.2em] overflow-hidden px-[0.1em] pb-[0.2em] text-[clamp(3.5rem,11vw,10rem)] font-light leading-[0.85] tracking-tight text-wine sm:text-right">
               <span className="inline-block">Length,</span><br />
@@ -195,7 +195,7 @@ export function StoryScroll() {
             <span className="giant outline-text text-giant text-[clamp(8rem,34vw,34rem)] text-gold/70">Art</span>
           </div>
           <Image src={cateye} alt="Burgundy cat eye nails with a marble accent" sizes="15vw"
-            className="float-c absolute right-[5%] top-[18%] hidden h-auto w-[15vw] max-w-52 rounded-xl object-cover shadow-2xl md:block" />
+            className="float-c absolute will-change-transform right-[5%] top-[18%] hidden h-auto w-[15vw] max-w-52 rounded-xl object-cover shadow-2xl md:block" />
           <div className="relative z-20 flex h-full flex-col justify-end px-6 pb-[8vh] sm:px-12">
             <p className="eyebrow text-gold">02 — Nail art, priced per nail</p>
             <div className="mt-4 flex max-w-3xl flex-wrap gap-x-5 gap-y-1 font-display text-2xl italic sm:text-4xl">
@@ -225,7 +225,7 @@ export function StoryScroll() {
         <div className="pointer-events-none absolute inset-0 z-10 flex items-center justify-center">
           <div className="bottle will-change-transform">
             <Image src={bottle} alt="" aria-hidden priority sizes="(min-width: 640px) 40vw, 60vw"
-              className="bottle-inner h-[40svh] w-auto drop-shadow-[0_40px_40px_rgba(60,10,20,0.35)] sm:h-[58svh]" />
+              className="bottle-inner h-[40svh] w-auto will-change-transform drop-shadow-[0_40px_40px_rgba(60,10,20,0.35)] sm:h-[58svh]" />
           </div>
         </div>
       </div>
